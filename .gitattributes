@@ -1,19 +1,12 @@
 ###############################################################################
 # Set default behavior to automatically normalize line endings.
 ###############################################################################
-# HTML, CSS ve JavaScript dosyalarını GitHub dil istatistiklerinden hariç tutar
-*.css linguist-vendored
-*.html linguist-vendored
-*.js linguist-vendored
-*.json linguist-vendored
-
-# Varsa bağımlılık ve build çıktılarını da hariç tutalım
-bin/* linguist-vendored
-obj/* linguist-vendored
-node_modules/* linguist-vendored
-
-# XAML dosyalarını belirginleştirmek/tespit ettirmek için (opsiyonel):
-*.xaml linguist-detectable=true
+*.csharp linguist-detectable=true 
+*.cshtml linguist-detectable=false
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+*.scss linguist-detectable=false
 
 ###############################################################################
 # Set default behavior for command prompt diff.
